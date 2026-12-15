@@ -65,18 +65,61 @@ simultaneously. Their individual effects were not isolated.*
 
 ## 3. Engineering Highlights
 
-- Custom decoder-only Transformer architecture implemented in PyTorch
-- BPE tokenization, sequence packing, and next-token prediction
-- Causal self-attention, RoPE, RMSNorm, SwiGLU, and weight tying
-- Model scaling, validation loss, and perplexity evaluation
-- Checkpoint persistence, recovery, and reproducible inference
+- **Transformer Architecture:** Custom decoder-only Transformer models implemented from scratch using PyTorch.
+- **Data Engineering:** Byte-level BPE tokenization, data deduplication, sequence packing, and next-token prediction.
+- **Core Model Components:** Causal multi-head self-attention, RoPE, RMSNorm, SwiGLU, residual connections, and weight tying.
+- **GPU Pretraining:** AdamW optimization, learning rate scheduling, gradient clipping, and checkpoint management.
+- **Model and Data Scaling:** Scaled from 10.16M to 25.70M parameters and from 100K to 400K training stories.
+- **Model Evaluation:** Validation loss, perplexity, generalization gap, and controlled decoding strategy experiments.
+- **Model Reliability:** Checkpoint recovery, strict weight loading, CPU/GPU numerical consistency, and deterministic inference.
+- **Model Publication:** Public Hugging Face repositories with verified remote checkpoint integrity for the 25M model.
 
 ## 4. Technical Presentation
 
-The project presentation is intended to document the model architecture, development workflow, training experiments, and evaluation results. See the repository files once the presentation has been uploaded.
+**[View Full Technical Presentation (PDF)](./FrankLM_10M_25M_V1_Architecture_20261214.pdf)**
 
-## 6. Release Status
+The 13-slide technical presentation documents the complete
+foundation model development lifecycle, including:
 
-The 10M model has completed pretraining. The 25M model is currently undergoing pretraining. Source code and additional model artifacts are pending final validation and publication clearance.
+- End-to-end model development workflow
+- Custom Transformer architecture and parameter distribution
+- GPU pretraining and validation learning curves
+- Model and data scaling experiments
+- Quantitative and qualitative evaluation
+- Local CPU inference and text generation demonstrations
+- Checkpoint recovery and model reliability
 
-This is a research and learning project, not a production-ready language model.
+## 5. Release Status
+
+| Project Milestone | Status |
+|:---|:---:|
+| FrankLM-V1-10M Development & Pretraining | Completed |
+| FrankLM-V1-25M Development & Pretraining | Completed |
+| Model and Data Scaling Evaluation | Completed |
+| Local CPU Recovery & Inference | Completed |
+| Hugging Face Model Publication | Completed |
+| 25M Remote Checkpoint SHA256 Verification | Passed |
+| Technical Presentation | Published |
+
+Both pretrained models are publicly available on Hugging Face.
+
+This GitHub repository serves as a technical portfolio documenting
+the model architecture, engineering methodology, experimental
+results, and development lifecycle.
+
+## 6. Research Scope & Limitations
+
+FrankLM is an independent AI research and engineering project
+designed to demonstrate hands-on capabilities in foundation
+model development, pretraining, scaling, evaluation,
+and reproducible inference.
+
+The models are experimental small language models trained on
+TinyStories, rather than production-ready or general-purpose
+language models.
+
+---
+
+**Author:** Jingru (Frank) Chen
+
+**Project Status:** Completed — December 2026
