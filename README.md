@@ -6,6 +6,8 @@
 
 FrankLM is an independent AI engineering project covering language model architecture, tokenization, pretraining, model scaling, evaluation, checkpoint recovery, and reproducible inference.
 
+https://github.com/jxc518/FrankLM-Foundation-Models/blob/main/FrankLM_10M_25M_V1_Architecture_20261214.pdf
+
 ## 2. Model Portfolio
 
 | Specification | FrankLM-V1-10M | FrankLM-V1-25M |
