@@ -71,12 +71,7 @@ simultaneously. Their individual effects were not isolated.*
 - Model scaling, validation loss, and perplexity evaluation
 - Checkpoint persistence, recovery, and reproducible inference
 
-## 4. Hugging Face Models
-
-- [FrankLM-V1-10M — Model Card](https://huggingface.co/Jxc518/FrankLM-V1-10M)
-- [FrankLM-V1-25M — Model Card](https://huggingface.co/Jxc518/FrankLM-V1-25M)
-
-## 5. Technical Presentation
+## 4. Technical Presentation
 
 The project presentation is intended to document the model architecture, development workflow, training experiments, and evaluation results. See the repository files once the presentation has been uploaded.
 
